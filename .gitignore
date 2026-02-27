@@ -1,0 +1,10 @@
+**/**/**/node_modules
+**/.terraform/
+**/.terraform.lock.hcl
+**/terraform.tfstate
+**/terraform.tfstate.backup
+**/.idea/
+**/.vscode/
+**/.DS_Store
+**/.env
+**/.env.local
