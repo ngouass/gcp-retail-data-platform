@@ -7,7 +7,7 @@ resource "google_storage_bucket" "source_code_bucket" {
 }
 
 resource "google_storage_bucket_object" "raw_events_ingestor" {
-  name   = "ingestor.zip"
+  name   = "ingestor_v4.zip"
   bucket = google_storage_bucket.source_code_bucket.name
   source = "../../../services/ingestion-functions/ingestor/ingestor.zip"
 }
